@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<ruleset name="portfolio-wordpress-form-fix">
+	<description>WordPress Coding Standards（子テーマと補助スクリプト）</description>
+	<file>wp-content/themes/sample-koumuten-child</file>
+	<file>scripts</file>
+	<exclude-pattern>*/assets/*</exclude-pattern>
+	<config name="installed_paths" value="vendor/wp-coding-standards/wpcs,vendor/phpcsstandards/phpcsutils,vendor/phpcsstandards/phpcsextra"/>
+	<arg name="extensions" value="php"/>
+	<arg value="s"/>
+	<rule ref="WordPress">
+		<!-- ファイル名は WordPress の慣習どおり（functions.php など） -->
+		<exclude name="WordPress.Files.FileName"/>
+		<!-- コメントは日本語で書くので、文末の「。」を認める -->
+		<exclude name="Squiz.Commenting.InlineComment.InvalidEndChar"/>
+	</rule>
+	<config name="minimum_wp_version" value="6.8"/>
+	<config name="text_domain" value="sample-koumuten-child"/>
+</ruleset>

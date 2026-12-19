@@ -1,0 +1,93 @@
+/*
+Theme Name: サンプル工務店 子テーマ（架空）
+Template: twentytwentyfive
+Version: 1.0.0
+Author: HRN
+License: GPL-2.0-or-later
+Text Domain: sample-koumuten-child
+Description: 架空の工務店サイト用の子テーマ。お問い合わせフォームの表示と確認画面を担当する。
+*/
+
+/* ===== お問い合わせフォーム ===== */
+
+/* 事例1：幅を固定値（640px）から100%に変えた。スマホでは見出しと入力欄を縦に並べる */
+.contact-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.contact-table th {
+	width: 30%;
+	padding: 12px;
+	text-align: left;
+	vertical-align: top;
+	background: #f3efe8;
+}
+
+.contact-table td {
+	padding: 12px;
+}
+
+.contact-table input:not([type="checkbox"]),
+.contact-table select,
+.contact-table textarea {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 100%;
+	font-size: 16px; /* 16px未満だとiPhoneで入力時に画面が拡大される */
+}
+
+.contact-table .required {
+	margin-left: 6px;
+	padding: 1px 6px;
+	font-size: 0.75em;
+	color: #fff;
+	background: #b0413e;
+}
+
+@media (max-width: 600px) {
+	.contact-table th,
+	.contact-table td {
+		display: block;
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	.contact-table th {
+		padding: 8px 12px;
+	}
+
+	.contact-table td {
+		padding: 8px 0 16px;
+	}
+}
+
+/* 事例3：確認画面。JavaScriptが動いたときだけ確認ボタンを使う（動かなければ通常の送信ボタン） */
+.confirm-actions,
+.confirm-panel,
+.has-confirm .submit-actions {
+	display: none;
+}
+
+.has-confirm .confirm-actions,
+.has-confirm.is-confirming .confirm-panel,
+.has-confirm.is-confirming .submit-actions {
+	display: block;
+}
+
+.has-confirm.is-confirming .contact-table:not(.confirm-table),
+.has-confirm.is-confirming .confirm-actions {
+	display: none;
+}
+
+.confirm-panel .confirm-table td {
+	white-space: pre-wrap;
+}
+
+.confirm-error {
+	color: #b0413e;
+}
+
+.submit-actions .back-button {
+	margin-right: 12px;
+}

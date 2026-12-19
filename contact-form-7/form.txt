@@ -1,0 +1,13 @@
+<table class="contact-table">
+<tr><th>お名前<span class="required">必須</span></th><td>[text* your-name autocomplete:name placeholder "山田 太郎"]</td></tr>
+<tr><th>メールアドレス<span class="required">必須</span></th><td>[email* your-email autocomplete:email placeholder "example@example.com"]</td></tr>
+<tr><th>電話番号</th><td>[tel your-tel autocomplete:tel placeholder "090-0000-0000"]</td></tr>
+<tr><th>ご相談の種類</th><td>[select your-type "新築のご相談" "リフォーム・修繕" "その他"]</td></tr>
+<tr><th>ご希望の連絡日</th><td>[date your-date min:today]</td></tr>
+<tr><th>ご相談内容<span class="required">必須</span></th><td>[textarea* your-message rows:6]</td></tr>
+<tr><th>個人情報の取り扱い<span class="required">必須</span></th><td>[acceptance your-consent] 個人情報の取り扱いに同意する [/acceptance]</td></tr>
+</table>
+<p class="confirm-error" role="alert"></p>
+<div class="confirm-actions"><button type="button" class="js-confirm">入力内容を確認する</button></div>
+<div class="confirm-panel"><p>次の内容で送信します。よろしければ「送信する」を押してください。</p><table class="contact-table confirm-table"></table></div>
+<div class="submit-actions"><button type="button" class="js-back back-button">戻る</button>[submit "送信する"]</div>

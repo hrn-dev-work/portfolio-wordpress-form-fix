@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-wordpress-form-fix",
+  "private": true,
+  "description": "WordPressのお問い合わせフォーム（Contact Form 7）の表示崩れ・自動返信・確認画面の修正事例（架空のサイト）",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "eslint",
+    "format": "prettier --write \"wp-content/**/*.js\" \"test/**/*.js\" eslint.config.js",
+    "format:check": "prettier --check \"wp-content/**/*.js\" \"test/**/*.js\" eslint.config.js"
+  },
+  "author": "HRN",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3"
+  }
+}

@@ -1,0 +1,7 @@
+<table class="contact-table">
+<tr><th>お名前<span class="required">必須</span></th><td>[text* your-name size:40 placeholder "山田 太郎"]</td></tr>
+<tr><th>メールアドレス<span class="required">必須</span></th><td>[email* your-email size:40 placeholder "example@example.com"]</td></tr>
+<tr><th>ご相談の種類</th><td>[select your-type "新築のご相談" "リフォーム・修繕" "その他"]</td></tr>
+<tr><th>ご相談内容<span class="required">必須</span></th><td>[textarea* your-message cols:50 rows:6]</td></tr>
+</table>
+[submit "送信する"]
